@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://atikul3673.github.io/sitemap.xml
